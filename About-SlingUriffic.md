@@ -31,17 +31,19 @@ This will create a settings.txt file if one does not exist, or will edit an exis
 
 ### Example Settings File:
 
-    <?xml version="1.0" encoding="us-ascii"?>
-    <Settings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
-      <Browsers>
-        <Browser Name="FF" Path="C:\Program Files (x86)\Mozilla Firefox\firefox.exe" IsDefault="true" />
-        <Browser Name="IE" Path="C:\Program Files (x86)\Internet Explorer\iexplore.exe" Arguments="-nohome" />
-      </Browsers>
-      <Patterns>
-        <Pattern BrowserName="IE" Match="codeplex.com" />
-        <Pattern BrowserName="IE" Match="microsoft.com" />
-      </Patterns>
-    </Settings>
+```xml
+<?xml version="1.0" encoding="us-ascii"?>
+<Settings>
+  <Browsers>
+    <Browser Name="FF" Path="C:\Program Files (x86)\Mozilla Firefox\firefox.exe" IsDefault="true" />
+    <Browser Name="IE" Path="C:\Program Files (x86)\Internet Explorer\iexplore.exe" Arguments="-nohome" />
+  </Browsers>
+  <Patterns>
+    <Pattern BrowserName="IE" Match="codeplex.com" />
+    <Pattern BrowserName="IE" Match="microsoft.com" />
+  </Patterns>
+</Settings>
+```
 
 In this case, codeplex.com and microsoft.com traffic is directed to Internet Explorer, and all other traffic will route to FireFox.
 
