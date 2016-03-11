@@ -11,7 +11,7 @@ SlingUriffic is designed to run as the default web browser on a Windows machine,
 ### Install/Uninstall
 * The setup for SlingUriffic generates a .reg file that contains the settings to register it as the default web browser. You'll need to double-click the reg file to actually install SlingUriffic.
 * To uninstall SlingUriffic, simply run whatever browser you wish to have the default browser, and make sure to have that browser detect if it is the default. The browser should prompt you to indicate that it is not the default browser and offer the opportunity to re-register itself. After that, you may delete SlingUriffic from your drive and there will be nothing left behind.
-* See documentation for detailed instructions.
+* See [documentation](https://github.com/steveshortt/SlingUriffic/wiki/About-SlingUriffic) for detailed instructions.
 
 
 ### Example Settings File:
