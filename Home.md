@@ -15,19 +15,19 @@ SlingUriffic is designed to run as the default web browser on a Windows machine,
 
 
 ### Example Settings File:
-
-    <?xml version="1.0" encoding="us-ascii"?>
-    <Settings>
-      <Browsers>
-        <Browser Name="FF" Path="C:\Program Files (x86)\Mozilla Firefox\firefox.exe" IsDefault="true" />
-        <Browser Name="IE" Path="C:\Program Files (x86)\Internet Explorer\iexplore.exe" Arguments="-nohome" />
-      </Browsers>
-      <Patterns>
-        <Pattern BrowserName="IE" Match="codeplex.com" />
-        <Pattern BrowserName="IE" Match="microsoft.com" />
-      </Patterns>
-    </Settings>
-
+```xml
+<?xml version="1.0" encoding="us-ascii"?>
+<Settings>
+  <Browsers>
+    <Browser Name="FF" Path="C:\Program Files (x86)\Mozilla Firefox\firefox.exe" IsDefault="true" />
+    <Browser Name="IE" Path="C:\Program Files (x86)\Internet Explorer\iexplore.exe" Arguments="-nohome" />
+  </Browsers>
+  <Patterns>
+    <Pattern BrowserName="IE" Match="codeplex.com" />
+    <Pattern BrowserName="IE" Match="microsoft.com" />
+  </Patterns>
+</Settings>
+```
 In this case, codeplex.com and microsoft.com traffic is directed to Internet Explorer, and all other traffic will route to FireFox.
 
 ### Why write SlingUriffic?
